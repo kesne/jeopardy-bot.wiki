@@ -1,0 +1,1 @@
+TODO: start heroku instances if they die, slash command to poke the heroku instance.
