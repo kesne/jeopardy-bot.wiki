@@ -1,1 +1,1 @@
-See the README section for details on how to deploy to Heroku. 
+Read the [README](https://github.com/kesne/jeopardy-bot#deploying-on-heroku) for details on how to deploy JeopardyBot on Heroku.
