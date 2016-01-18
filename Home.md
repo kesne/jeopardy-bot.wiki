@@ -1,1 +1,1 @@
-Welcome to the jeopardy-bot wiki!
+Welcome to the JeopardyBot wiki!
