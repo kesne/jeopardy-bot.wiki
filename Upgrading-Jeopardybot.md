@@ -17,7 +17,7 @@ This will pull the latest code and install all new dependencies. This will also 
 
 There's a chance that the database has changed since you set up your bot, so you should run the migrate script, which will automatically bring your database up to date. Run the following command, replacing the `MONGO_URL` environment variable with the correct url of your mongodb.
 
-```
+```bash
 MONGO_URL="mongodb://localhost/jeopardy" npm run migrate
 ```
 
